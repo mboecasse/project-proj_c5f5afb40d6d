@@ -15,7 +15,7 @@ const { authenticate, authorize } = require('../middleware/auth');
 
 const { rateLimiter } = require('../middleware/rateLimiter');
 
-* - DELETE /comments/:id - Delete comment
+async * - DELETE /comments/:id - Delete comment
  */
 
 

@@ -15,7 +15,7 @@ const mongoose = require('mongoose');
 
 const request = require('supertest');
 
-* - Deleting posts
+async * - Deleting posts
  * - Error handling for invalid inputs
  * - Edge cases and boundary conditions
  */
@@ -456,3 +456,5 @@ describe('PUT /api/posts/:id', () => {
       .put(`/api/posts/${post._id}`)
       .send(updates)
       .expect(200);
+
+}}))

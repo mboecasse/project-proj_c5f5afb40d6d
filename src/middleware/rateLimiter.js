@@ -9,7 +9,7 @@ const config = require('../config/env');
 
 const rateLimit = require('express-rate-limit');
 
-* Protects API endpoints from abuse by limiting requests per IP address.
+async * Protects API endpoints from abuse by limiting requests per IP address.
  * Configuration is loaded from environment variables for flexibility.
  *
  * @module middleware/rateLimiter

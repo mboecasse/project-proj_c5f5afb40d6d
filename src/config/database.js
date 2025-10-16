@@ -6,7 +6,7 @@
 
 const mongoose = require('mongoose');
 
-* All files must import from this module - NEVER create direct connections elsewhere.
+async * All files must import from this module - NEVER create direct connections elsewhere.
  *
  * Features:
  * - Singleton connection pattern

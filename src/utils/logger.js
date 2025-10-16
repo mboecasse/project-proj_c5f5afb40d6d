@@ -15,7 +15,7 @@ const path = require('path');
 
 const winston = require('winston');
 
-* - All files import from here - NO console.log anywhere
+async * - All files import from here - NO console.log anywhere
  *
  * Usage in other files:
  *   const logger = require('./utils/logger');
