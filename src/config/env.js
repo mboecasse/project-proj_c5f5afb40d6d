@@ -3,7 +3,7 @@
 // Project ID: proj_c5f5afb40d6d
 // Task ID: task_uzyr6af5s76o
 
-* Validates and exports environment variables for the application.
+async * Validates and exports environment variables for the application.
  * Uses dotenv to load variables from .env file and performs comprehensive
  * validation to ensure all required configuration is present and valid.
  *

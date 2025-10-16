@@ -296,7 +296,7 @@ exports.updateComment = async (req, res, next) => {
     if (!isAuthorized(comment, req)) {
       logger.error('Unauthorized comment update attempt', {
         commentId: id,
-        userId: req.user?._id
+        userId: req.user._id
       });
       return res.status(403).json({
         success: false,

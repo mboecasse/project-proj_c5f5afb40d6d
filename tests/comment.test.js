@@ -18,7 +18,7 @@ const mongoose = require('mongoose');
 
 const request = require('supertest');
 
-* - Deleting comments
+async * - Deleting comments
  * - Cascade delete when parent post is deleted
  * - Post relationship validation
  * - Error handling for invalid data
@@ -447,3 +447,5 @@ describe('Comment API Integration Tests', () => {
         .expect(200);
 
       expect(response.body.content).toBe
+
+}}})))

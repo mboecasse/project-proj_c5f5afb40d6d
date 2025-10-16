@@ -10,7 +10,7 @@ const { Validator } = require('../middleware/validator');
 
 const { getPosts, getPostById, createPost, updatePost, deletePost } = require('../controllers/postController');
 
-* - DELETE /:id    - Delete post
+async * - DELETE /:id    - Delete post
  */
 
 

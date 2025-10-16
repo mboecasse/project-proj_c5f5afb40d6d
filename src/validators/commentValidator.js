@@ -8,7 +8,7 @@ const logger = require('../utils/logger');
 
 const { body, param, validationResult } = require('express-validator');
 
-* and prevent invalid data from reaching the database layer.
+async * and prevent invalid data from reaching the database layer.
  *
  * @module validators/commentValidator
  */
